@@ -1,0 +1,47 @@
+name: mdall_app
+description: Markdown clipping for macOS and Android.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ^3.12.2
+dependencies:
+  flutter:
+    sdk: flutter
+  appflowy_editor:
+    path: third_party/appflowy_editor
+  cupertino_icons: ^1.0.8
+  path_provider: ^2.1.6
+  share_plus: ^10.1.4
+  flutter_secure_storage: ^10.3.1
+  http: ^1.6.0
+  yaml: ^3.1.3
+  yaml_edit: ^2.2.4
+  markdown: ^7.3.1
+  intl: ^0.20.2
+  uuid: ^4.5.3
+  record: ^7.1.0
+  permission_handler: ^12.0.3
+  path: ^1.9.1
+  mime: ^2.0.0
+  material_symbols_icons: ^4.2951.0
+  flutter_markdown_plus: ^1.0.7
+  flutter_svg: ^2.2.3
+  file_selector: ^1.1.0
+  minio: ^3.5.8
+  receive_sharing_intent: ^1.8.1
+  archive: ^4.0.7
+  xml: ^6.6.1
+  image_picker: ^1.2.2
+  curl_parser: ^0.1.2
+  json_explorer: ^0.1.2
+  json_field_editor: ^1.2.1
+  better_networking: ^0.0.3
+  provider: ^6.1.5+1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/brand_icons/
